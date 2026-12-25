@@ -1,0 +1,9 @@
+{
+ "version": "2026.12.25-e",
+ "file": "HVACPro_Setup.zip",
+ "sha256": "f5fa48fa5c28a56d502fb7564ba99c682facb8bd1003c9898ef664a10dec1cff",
+ "notes": [
+  "First update from the internet - it works!",
+  "HPNEW: check for a new version, or set Automatic / Ask first / Off"
+ ]
+}
