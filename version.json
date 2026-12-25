@@ -1,9 +1,11 @@
 {
- "version": "2026.12.25-e",
+ "version": "2026.12.25-h",
  "file": "HVACPro_Setup.zip",
- "sha256": "f5fa48fa5c28a56d502fb7564ba99c682facb8bd1003c9898ef664a10dec1cff",
+ "sha256": "c299c83573214007c244cf450cf022c21f2ed71c55d3728f4f4fc8b04f14d0e0",
  "notes": [
-  "First update from the internet - it works!",
-  "HPNEW: check for a new version, or set Automatic / Ask first / Off"
+  "Air terminal library (HG): pictures, sizes, icon and layer for every type",
+  "Terminal symbols redrawn, arrows out for supply and in for return / exhaust",
+  "Vertical duct and pipe risers you can tap from (DVR, PVR)",
+  "Run HPUPDATE to bring terminals already drawn to the new symbols"
  ]
 }
