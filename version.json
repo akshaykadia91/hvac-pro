@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.25-i",
+  "version": "2026.12.26-a",
   "file": "HVACPro_Setup.zip",
-  "sha256": "7826f717aac1daafafe59241cf5bf1b5c9faf69c26e35efbb7fee82e686bd169",
+  "sha256": "200aa634acc98d31f3c22135f894c413328b64595ee99c344f9625e617983d89",
   "notes": [
-    "Every part and tool is now in the pop-up (All parts), menu and ribbon, with icons. P-trap, cleanout and Nahani trap have their own symbols."
+    "Command guide inside HVAC Pro: type HPGUIDE. All commands, steps, pictures and a search box; works without internet."
   ]
 }
