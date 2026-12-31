@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.26-a",
+  "version": "2026.12.31-b",
   "file": "HVACPro_Setup.zip",
-  "sha256": "200aa634acc98d31f3c22135f894c413328b64595ee99c344f9625e617983d89",
+  "sha256": "04f0a276c7657d8ca3ecba06b12c5cf715537a55436e81d6bc1f9df639628dbe",
   "notes": [
-    "Command guide inside HVAC Pro: type HPGUIDE. All commands, steps, pictures and a search box; works without internet."
+    "New drop collar: type DDC. Shoe, branch duct and collar in one go, no grille. HD joins main duct and collar in two clicks."
   ]
 }
