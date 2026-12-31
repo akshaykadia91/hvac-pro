@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.31-d",
+  "version": "2026.12.31-f",
   "file": "HVACPro_Setup.zip",
-  "sha256": "f7b99257cf995417ab5551169088b4c7e4e6e3724b7f43e88cb70b33c668130d",
+  "sha256": "86f974ea0ce289f5ae1f25ffeaf423817fd0e23d3acfb8ec26016a9580514ae6",
   "notes": [
-    "New DCONV: turns ducts drawn as plain lines into live, joined HVAC Pro parts.",
-    "Drop collar (DDC) fixed for inch and metre drawings, and simpler to use.",
-    "Radius shoe as an option in DUCTSET.",
-    "HPUPDATE no longer renames your own M-HVAC layers."
+    "DCONV now reads ducts made of blocks and xrefs, loose parallel lines, 45 deg shoes, plenums and tees with bends.",
+    "DCONV asks for the system when a duct layer has another name.",
+    "HJ joins two ducts of the same size into one duct.",
+    "Hidden lines fixed on drawings with many levels."
   ]
 }
