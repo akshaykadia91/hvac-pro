@@ -1,8 +1,11 @@
 {
-  "version": "2026.12.31-b",
+  "version": "2026.12.31-d",
   "file": "HVACPro_Setup.zip",
-  "sha256": "04f0a276c7657d8ca3ecba06b12c5cf715537a55436e81d6bc1f9df639628dbe",
+  "sha256": "f7b99257cf995417ab5551169088b4c7e4e6e3724b7f43e88cb70b33c668130d",
   "notes": [
-    "New drop collar: type DDC. Shoe, branch duct and collar in one go, no grille. HD joins main duct and collar in two clicks."
+    "New DCONV: turns ducts drawn as plain lines into live, joined HVAC Pro parts.",
+    "Drop collar (DDC) fixed for inch and metre drawings, and simpler to use.",
+    "Radius shoe as an option in DUCTSET.",
+    "HPUPDATE no longer renames your own M-HVAC layers."
   ]
 }
