@@ -1,11 +1,9 @@
 {
-  "version": "2026.12.31-f",
+  "version": "2026.12.31-g",
   "file": "HVACPro_Setup.zip",
-  "sha256": "86f974ea0ce289f5ae1f25ffeaf423817fd0e23d3acfb8ec26016a9580514ae6",
+  "sha256": "31738093d6a17af359ffde56b6251d6034b05f22ecebf35b150f6d0a7ec51417",
   "notes": [
-    "DCONV now reads ducts made of blocks and xrefs, loose parallel lines, 45 deg shoes, plenums and tees with bends.",
-    "DCONV asks for the system when a duct layer has another name.",
-    "HJ joins two ducts of the same size into one duct.",
-    "Hidden lines fixed on drawings with many levels."
+    "Duct collars are on the layer of their duct system (EN-DUCT-SA, RA, FA, EA, KE).",
+    "Collars drawn before move to that layer with HPUPDATE."
   ]
 }
