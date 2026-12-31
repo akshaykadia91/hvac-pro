@@ -1,9 +1,10 @@
 {
-  "version": "2026.12.31-g",
+  "version": "2026.12.31-h",
   "file": "HVACPro_Setup.zip",
-  "sha256": "31738093d6a17af359ffde56b6251d6034b05f22ecebf35b150f6d0a7ec51417",
+  "sha256": "215e93857b51bc7c9fa3ae88b28e7ce4515e1df4c24681df0d9cf0359baff1b0",
   "notes": [
-    "Duct collars are on the layer of their duct system (EN-DUCT-SA, RA, FA, EA, KE).",
-    "Collars drawn before move to that layer with HPUPDATE."
+    "DCONV finds vertical tapers (same width, other height) and keeps the right height on each side.",
+    "Off-centre tapers become normal reducers.",
+    "DCONV reports two heights on one run with no taper between them."
   ]
 }
