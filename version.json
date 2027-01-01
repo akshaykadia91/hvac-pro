@@ -1,10 +1,10 @@
 {
-  "version": "2026.12.31-h",
+  "version": "2027.01.01-b",
   "file": "HVACPro_Setup.zip",
-  "sha256": "215e93857b51bc7c9fa3ae88b28e7ce4515e1df4c24681df0d9cf0359baff1b0",
+  "sha256": "987687c127beb6de17c620aa0afa4d79c15e403b3b5ea58dea7be5e837aa1944",
   "notes": [
-    "DCONV finds vertical tapers (same width, other height) and keeps the right height on each side.",
-    "Off-centre tapers become normal reducers.",
-    "DCONV reports two heights on one run with no taper between them."
+    "Duct end cap is a solid flat plate; old end caps change by themselves when a drawing opens.",
+    "New DHATCH: solid hatch in the duct parts you pick.",
+    "New parts: vertical taper, off-centre taper, radius shoe, short rise / drop."
   ]
 }
