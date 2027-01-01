@@ -1,10 +1,9 @@
 {
-  "version": "2027.01.01-b",
+  "version": "2027.01.01-c",
   "file": "HVACPro_Setup.zip",
-  "sha256": "987687c127beb6de17c620aa0afa4d79c15e403b3b5ea58dea7be5e837aa1944",
+  "sha256": "7838168bf331e7b99a65e23f7ad5e6d65d454bdaa8fdebc7df216beb94f5c3c8",
   "notes": [
-    "Duct end cap is a solid flat plate; old end caps change by themselves when a drawing opens.",
-    "New DHATCH: solid hatch in the duct parts you pick.",
-    "New parts: vertical taper, off-centre taper, radius shoe, short rise / drop."
+    "DHATCH: solid hatch now also for pipes, valves, units, fans, terminals and flexible ducts.",
+    "Separate hatch layers for ducts, pipes, and units / terminals."
   ]
 }
