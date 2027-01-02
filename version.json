@@ -1,12 +1,10 @@
 {
-  "version": "2027.01.01-g",
+  "version": "2027.01.02-b",
   "file": "HVACPro_Setup.zip",
-  "sha256": "ab1e551ffe3d4a2d08078104fbe0c2a76c7f2ca5a2e008711df866ef86ffcbc2",
+  "sha256": "1b53ef4c865b30cf164b97bab337ee91e02e14dc5219e5c8757f5ae30677452c",
   "notes": [
-    "Repaired: HPNEW, the automatic update and the change of old end caps did not work in 2027.01.01-b and -c.",
-    "All commands checked; faults repaired in DSIZE, PSIZE, HJ, HPSPACE, HPCOPYBR, PRISEC and others.",
-    "Exploded parts are closed polylines now, without attribute words.",
-    "HPEXPLODE > Whole: the whole drawing to plain lines, for sharing (use a copy).",
-    "Some option letters changed, e.g. Clear = CL, Spacing = SP."
+    "Hatch: a separate layer and colour for each duct and pipe type (new command DHATCHCOL).",
+    "DHATCH is for ducts and pipes only; drawings hatched before change by themselves.",
+    "DCONV finds shoe collars with an arc or 45 degree line on one side and a straight line on the other, however they are drawn."
   ]
 }
