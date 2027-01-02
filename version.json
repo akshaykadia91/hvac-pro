@@ -1,9 +1,12 @@
 {
-  "version": "2027.01.01-c",
+  "version": "2027.01.01-f",
   "file": "HVACPro_Setup.zip",
-  "sha256": "7838168bf331e7b99a65e23f7ad5e6d65d454bdaa8fdebc7df216beb94f5c3c8",
+  "sha256": "89c6a986392bab4cd4bd578a72fcc17c1d58f2eb1c304680e3ef4f1b76137d50",
   "notes": [
-    "DHATCH: solid hatch now also for pipes, valves, units, fans, terminals and flexible ducts.",
-    "Separate hatch layers for ducts, pipes, and units / terminals."
+    "Repaired: HPNEW, the automatic update and the change of old end caps did not work in 2027.01.01-b and -c.",
+    "All commands checked; faults repaired in DSIZE, PSIZE, HJ, HPSPACE, HPCOPYBR, PRISEC and others.",
+    "Exploded parts are closed polylines now, without attribute words.",
+    "HPEXPLODE > Whole: the whole drawing to plain lines, for sharing (use a copy).",
+    "Some option letters changed, e.g. Clear = CL, Spacing = SP."
   ]
 }
