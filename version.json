@@ -1,7 +1,7 @@
 {
-  "version": "2027.01.01-f",
+  "version": "2027.01.01-g",
   "file": "HVACPro_Setup.zip",
-  "sha256": "89c6a986392bab4cd4bd578a72fcc17c1d58f2eb1c304680e3ef4f1b76137d50",
+  "sha256": "ab1e551ffe3d4a2d08078104fbe0c2a76c7f2ca5a2e008711df866ef86ffcbc2",
   "notes": [
     "Repaired: HPNEW, the automatic update and the change of old end caps did not work in 2027.01.01-b and -c.",
     "All commands checked; faults repaired in DSIZE, PSIZE, HJ, HPSPACE, HPCOPYBR, PRISEC and others.",
