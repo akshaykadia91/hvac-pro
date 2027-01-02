@@ -1,10 +1,11 @@
 {
-  "version": "2027.01.02-b",
+  "version": "2027.01.02-c",
   "file": "HVACPro_Setup.zip",
-  "sha256": "1b53ef4c865b30cf164b97bab337ee91e02e14dc5219e5c8757f5ae30677452c",
+  "sha256": "9a076d4c4bd003c91dc1b50195cb89e9f9e6561a56e0228d449176d1db5c364a",
   "notes": [
-    "Hatch: a separate layer and colour for each duct and pipe type (new command DHATCHCOL).",
-    "DHATCH is for ducts and pipes only; drawings hatched before change by themselves.",
-    "DCONV finds shoe collars with an arc or 45 degree line on one side and a straight line on the other, however they are drawn."
+    "DCONV repaired: 2027.01.02-b stopped with a function error at shoe collars with an arc.",
+    "DCONV asks less: insulation comes from the drawing, size texts are followed along their leader (also 2#, 4#), and it is faster.",
+    "Ducts with no size text are asked width by width or marked red; HPCHECK asks again.",
+    "DCONV reads more shapes: open polyline branches, opposite branches, tapers drawn as two lines. Pipes are left as drawn."
   ]
 }
